@@ -1,0 +1,6 @@
+{
+  "name": "Prisma Insights",
+  "description": "Interactive data visualization and editorial analytics dashboard featuring 10 responsive SVG charts, live filters, scrollytelling columns, 7 WCAG 2.2 AA themes, and CSV export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
